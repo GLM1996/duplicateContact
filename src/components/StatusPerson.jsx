@@ -44,7 +44,7 @@ const StatusPerson = ({ onDuplicated }) => {
 
 
     return (
-        <div>
+        <div className="flex justify-center items-center">
             {status.length === 0 ? (
                 <CardNoDuplicated />
             ) : (

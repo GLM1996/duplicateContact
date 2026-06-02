@@ -1,4 +1,5 @@
 import { create } from "zustand";
+import { decodeContextParam } from "../utils/functions";
 
 export const useFubContext = create((set, get) => ({
   account: null,
@@ -37,10 +38,11 @@ export const useFubContext = create((set, get) => ({
       }
 
       // Decodificar Base64
-      const decodedContext = atob(contextParam);
+      //const decodedContext = atob(contextParam);
 
       // Parsear JSON
-      const context = JSON.parse(decodedContext);
+      //const context = JSON.parse(decodedContext);
+      const context = decodeContextParam(contextParam)
 
       const account = context.account || {};
       const user = context.user || {};

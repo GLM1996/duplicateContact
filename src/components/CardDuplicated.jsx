@@ -13,7 +13,7 @@ const CardDuplicated = ({ items = [] }) => {
 
         {/* Texto */}
         <p className="font-semibold text-sm md:text-base text-center flex-1">
-          DUPLICADO — Contacte al admin
+          DUPLICATED — Contact to admin
         </p>
 
         {/* Sirena derecha */}

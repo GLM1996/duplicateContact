@@ -18,7 +18,7 @@ export default function App() {
 
   return (
     <div className={`flex flex-col w-full items-center p-2 ${isDuplicated ? "bg-amber-400" : "bg-blue-300"}`}>
-      <h1>Duplicated Contact Detector</h1>
+      
       <StatusPerson onDuplicated={changeDuplicated} />
     </div>
   );
